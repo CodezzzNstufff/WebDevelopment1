@@ -730,3 +730,19 @@ the layouts, animations, and custom assets for this project:
     the card frames and stylized alternating striped rows on data tables.
 
 */
+/* 
+REFERENCES & CODE ATTRIBUTIONS (NEW STYLES)
+Tutorials and documentation used for Assignment 2 styling:
+
+1. CSS Flexible Box Layout
+   - URL: https://mozilla.org
+   - Adaptation: Built responsive Flexbox form layouts, fieldsets, and button bars.
+
+2. Fomantic UI Customization & Overrides
+   - URL: https://fomantic-ui.com
+   - Adaptation: Overrode default Fomantic UI card, table, menu, and progress classes to match the dark retro-cyber color scheme.
+
+3. CSS Object-Fit & Responsive Image Scaling
+   - URL: https://w3schools.com
+   - Adaptation: Used object-fit: contain and grid-template-columns to align mixed artwork aspect ratios neatly.
+*/
