@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Transmit Data</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="ticker-wrap">
+    <div class="ticker">
+        <span class="ticker-item">⚠️ SYSTEM WARNING: RETRO-CYBER INTERFACE LOADED...</span>
+        <span class="ticker-item">INITIALIZING CONTENT CODES...</span>
+        <span class="ticker-item">WELCOME TO ANTHONY'S DATABASE...</span>
+        <span class="ticker-item">PORTFOLIO PROTOCOLS ONLINE...</span>
+        
+        <span class="ticker-item">⚠️ SYSTEM WARNING: RETRO-CYBER INTERFACE LOADED...</span>
+        <span class="ticker-item">INITIALIZING CONTENT CODES...</span>
+        <span class="ticker-item">WELCOME TO ANTHONY'S DATABASE...</span>
+        <span class="ticker-item">PORTFOLIO PROTOCOLS ONLINE...</span>
+    </div>
+</div>
+
+    <header>
+        <h1>Transmit Message 🗯</h1>
+         <nav>
+            <a href="index.html">Home</a>
+            <a href="hobbies.html">Hobbies</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="contact.html" class="active-nav" >Contact</a>
+            <a href="multimedia.html">Multimedia</a>
+            <a href="gaming.html">Gaming</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>●Establish Uplink</h2>
+            <p>If you have any questions you want to ask—such as game recommendations, calisthenics tips, cooking ideas, or coding help, fill out the transmission terminal below to send data straight to my Database ( -_•)ᡕᠵデᡁ᠊╾━</p>
+
+            <form action="#" method="post" class="cyber-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="username">Handle / Name *</label>
+                        <input type="text" id="username" name="username" 
+                               placeholder="e.g. CyberRunner99" 
+                               pattern="[A-Za-z0-9_ ]{2,25}" 
+                               title="Please enter 2 to 25 letters, numbers, or underscores." 
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Comm Link (Email) *</label>
+                        <input type="email" id="email" name="email" 
+                               placeholder="user@outrun.net" 
+                               required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="rating">Site Vibe Rating (1–10) *</label>
+                        <input type="number" id="rating" name="rating" 
+                               min="1" max="10" value="10" 
+                               title="Enter a number between 1 and 10." 
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="topic">Transmission Topic *</label>
+                        <select id="topic" name="topic" required>
+                            <option value="">-- Select a Protocol --</option>
+                            <option value="gaming">Gaming / Retro Movies</option>
+                            <option value="calisthenics">Calisthenics &amp; Fitness</option>
+                            <option value="coding">Web Dev / Coding Help</option>
+                            <option value="cooking">Cooking &amp; Recipes</option>
+                        </select>
+                    </div>
+                </div>
+
+                <fieldset class="form-fieldset">
+                    <legend>Preferred Session Type *</legend>
+                    <div class="flex-options">
+                        <label class="option-label">
+                            <input type="radio" name="mode" value="fps" required> Late Night Gaming
+                        </label>
+                        <label class="option-label">
+                            <input type="radio" name="mode" value="sandbox"> Cooking Collab
+                        </label>
+                        <label class="option-label">
+                            <input type="radio" name="mode" value="workout"> Park Bar Session
+                        </label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-fieldset">
+                    <legend>Interests You Share</legend>
+                    <div class="flex-options">
+                        <label class="option-label">
+                            <input type="checkbox" name="interest" value="80s-scifi"> 80s Sci-Fi Cinema
+                        </label>
+                        <label class="option-label">
+                            <input type="checkbox" name="interest" value="synthwave"> Synthwave / Metal
+                        </label>
+                        <label class="option-label">
+                            <input type="checkbox" name="interest" value="digital-art"> Video Editing / Art
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="message">Data Packet (Message) *</label>
+                    <textarea id="message" name="message" rows="4" 
+                              placeholder="Type your message here..." 
+                              required></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="cyber-btn">Transmit Data</button>
+                    <button type="reset" class="cyber-btn btn-secondary">Wipe Terminal</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 [Anthony.L]. All rights reserved.</p>
+    </footer>
+</body>
+</html>
